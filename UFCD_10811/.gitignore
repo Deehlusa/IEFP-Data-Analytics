@@ -1,0 +1,18 @@
+# Arquivos temporarios e locks de editores
+.~lock.*
+*.tmp
+
+# Pastas historicas, downloads do Teams e auxiliares locais
+_arquivo/
+teams_arquivos/
+skills/
+
+# Binarios, bancos locais, documentos Word e compactados
+*.db
+*.sqlite
+*.sqlite3
+*.docx
+*.doc
+*.zip
+*.rar
+*.7z
